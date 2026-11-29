@@ -9,6 +9,16 @@
 
 const ARTIGOS = [
   {
+    id: "poderoso-chefao-maquiavel",
+    editoria: "Cultura · Cinema · Filosofia",
+    titulo: "O Poderoso Chefão sob uma perspectiva maquiavélica",
+    linha: "Maquiavel teria aprovado ou desaprovado as ações de Michael Corleone para manter seu poder?",
+    data: "Novembro/2026",
+    capa: "artigos/img/poderoso-chefao-maquiavel-capa.jpg",
+    alt: "Al Pacino como Michael Corleone sentado à mesa de jantar em O Poderoso Chefão",
+    foco: "center 30%"
+  },
+  {
     id: "matematica-dos-jogos-de-azar",
     editoria: "Cultura · Cinema · Matemática",
     titulo: "A Matemática dos Jogos de Azar",
