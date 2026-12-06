@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Do fio ao agente — Notas de Cesar</title>
+  <meta name="description" content="Dos cartões perfurados aos agentes de IA: uma breve história da programação.">
+  <meta name="keywords" content="Computação, História, Sociedade">
+
+  <meta name="author" content="Cesar Augusto Andrade Ferreira">
+  <link rel="canonical" href="https://cesaraugustoandrade.com/artigos/do-fio-ao-agente.html">
+  <meta property="article:author" content="Cesar Augusto Andrade Ferreira">
+  <meta property="article:tag" content="Computação">
+  <meta property="article:tag" content="História">
+  <meta property="article:tag" content="Sociedade">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Do fio ao agente",
+    "description": "Dos cartões perfurados aos agentes de IA: uma breve história da programação.",
+    "image": "https://cesaraugustoandrade.com/artigos/img/do-fio-ao-agente-capa.jpg",
+    "datePublished": "2026-12",
+    "keywords": ["Computação", "História", "Sociedade"],
+    "inLanguage": "pt-BR",
+    "mainEntityOfPage": "https://cesaraugustoandrade.com/artigos/do-fio-ao-agente.html",
+    "author": {
+      "@type": "Person",
+      "@id": "https://cesaraugustoandrade.com/#cesar",
+      "name": "Cesar Augusto Andrade Ferreira",
+      "url": "https://cesaraugustoandrade.com/"
+    },
+    "publisher": {
+      "@type": "Person",
+      "@id": "https://cesaraugustoandrade.com/#cesar",
+      "name": "Cesar Augusto Andrade Ferreira"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://cesaraugustoandrade.com/#site",
+      "name": "Notas de Cesar"
+    }
+  }
+  </script>
+
+  <meta property="og:title" content="Do fio ao agente">
+  <meta property="og:description" content="Dos cartões perfurados aos agentes de IA: uma breve história da programação.">
+  <meta property="og:image" content="https://cesaraugustoandrade.com/artigos/img/do-fio-ao-agente-capa.jpg">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://cesaraugustoandrade.com/artigos/do-fio-ao-agente.html">
+  <meta property="og:site_name" content="Notas de Cesar">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0WT37SH918"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0WT37SH918');
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="artigo.css">
+  <style>
+    /* Extras deste artigo: listas, linha do tempo e palavras-chave */
+    .corpo ul { font-family: var(--serif); font-size: 20px; line-height: 1.55; margin: 0 0 24px; padding-left: 22px; color: #1d1d1d; }
+    .corpo li { margin-bottom: 10px; }
+    .corpo li::marker { color: var(--vermelho); }
+    .corpo code { font-size: .85em; background: var(--papel-2); padding: 1px 5px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 6px; }
+    .tags a { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; text-decoration: none; border: 1px solid var(--tinta); padding: 5px 10px; }
+    .tags a:hover { background: var(--tinta); color: var(--papel); }
+    @media (max-width: 640px) {
+      .corpo ul { font-size: 18.5px; }
+    }
+  </style>
+  <script src="../compartilhar.js" defer></script>
+</head>
+<body>
+
+  <div class="faixa"></div>
+  <header class="barra">
+    <a class="marca" href="../">Notas de Cesar</a>
+    <nav>
+      <a href="../#graficos">Gráficos</a>
+      <a href="../#artigos">Artigos</a>
+      <a href="../#sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <article>
+    <header class="cabeca">
+      <span class="editoria">Computação · História · Sociedade</span>
+      <h1>Do fio ao agente</h1>
+      <p class="linha-fina">Dos cartões perfurados aos agentes de IA: uma breve história de como aprendemos a dar ordens às máquinas</p>
+      <div class="assinatura">Por <b><a href="../#sobre" rel="author">Cesar Augusto Andrade Ferreira</a></b> · Dezembro/2026</div>
+    </header>
+
+    <figure class="capa">
+      <img src="img/do-fio-ao-agente-capa.jpg" alt="Ilustração em mosaico de um fio dourado que atravessa a história da programação: um tear de Jacquard, as programadoras do ENIAC conectando cabos, mainframes, casas com computadores dos anos 1980 e, entre as nuvens, agentes de IA trabalhando com pessoas">
+      <figcaption>Do tear de Jacquard aos agentes de IA. Ilustração gerada com IA</figcaption>
+    </figure>
+
+    <div class="corpo">
+      <p>
+        Comecei a aprender a programar em 2020, com o curso de Python do Gustavo Guanabara no YouTube. Meu
+        objetivo era abrir portas para a carreira em ciência de dados, área que passou a me interessar depois de
+        assistir a <i>Moneyball: O Homem que Mudou o Jogo</i>. É um excelente filme, com Brad Pitt e Jonah Hill,
+        que mostra como a estatística foi usada para montar um time de beisebol competitivo com um dos menores
+        orçamentos da liga.
+      </p>
+      <p>
+        Desde então, fui dos scripts simples de tratamento de dados até modelos econométricos, e construí este
+        site onde você está lendo este artigo. Então, no fim de 2022, veio o ChatGPT. Hoje, como analista de
+        dados, não escrevo apenas scripts para tratamento de dados ou automações: crio sistemas completos, com o
+        apoio de IA e de agentes.
+      </p>
+      <p>
+        Essa mudança me fez olhar para trás. Neste artigo, faço um apanhado histórico da evolução da
+        programação, dos cartões perfurados aos agentes de IA, para entender como chegamos até aqui.
+      </p>
+
+      <h2>Uma distância que encolhe</h2>
+      <p>
+        Programar sempre foi traduzir uma intenção humana em comportamento de máquina. O que mudou em dois
+        séculos foi a distância entre quem pensa a tarefa e o hardware que a executa.
+      </p>
+      <p>
+        No começo, a tradução era física: furos em cartões, cabos plugados, chaves viradas à mão. Depois virou
+        números, depois palavras abreviadas, depois linguagens quase matemáticas, e hoje frases em português
+        dirigidas a um agente de IA.
+      </p>
+      <p>
+        O fio condutor deste texto é a <b>abstração</b>. Cada geração construiu uma camada que escondia os
+        detalhes da anterior, e cada camada trouxe mais gente para dentro do ofício. Nenhuma camada, porém,
+        eliminou as de baixo: o código de máquina continua lá, apenas mais longe dos olhos.
+      </p>
+
+      <h2>Instruções antes dos computadores (1801–1936)</h2>
+      <p>
+        A primeira máquina “programável” de uso real não calculava nada: tecia. Em 1804, Joseph-Marie Jacquard
+        apresentou um tear controlado por cartões perfurados, em que cada furo decidia se um fio subia ou descia.
+        Trocar os cartões mudava o desenho do tecido sem mexer na máquina. A separação entre máquina e instrução
+        nasce aí.
+      </p>
+      <p>
+        Charles Babbage levou a ideia ao cálculo. Depois da Máquina Diferencial, projetou na década de 1830 a
+        <b>Máquina Analítica</b>, com “moinho” (processador), “armazém” (memória) e entrada por cartões. Ela
+        nunca foi concluída, mas sua arquitetura antecipa o computador moderno em um século.
+      </p>
+      <p>
+        Em 1843, Ada Lovelace traduziu um artigo sobre a Máquina Analítica e acrescentou notas mais longas que o
+        original. A Nota G descreve passo a passo um procedimento para calcular os números de Bernoulli,
+        considerado o primeiro programa publicado. Lovelace também intuiu que a máquina poderia manipular
+        símbolos em geral, não só números.
+      </p>
+      <p>
+        No fim do século XIX, Herman Hollerith usou cartões perfurados para tabular o censo americano de 1890,
+        reduzindo anos de trabalho a meses. Sua empresa daria origem à IBM, e o cartão perfurado seria o
+        principal meio de entrada de programas até os anos 1970.
+      </p>
+      <p>
+        Faltava a teoria. Em 1936, Alan Turing descreveu uma máquina abstrata capaz de executar qualquer
+        procedimento mecânico, e Alonzo Church chegou a resultado equivalente pelo cálculo lambda. Ali ficou
+        definido, em termos lógicos, o que significa “computar” e, por tabela, o que significa programar.
+      </p>
+
+      <h2>Cabos, chaves e válvulas (1937–1948)</h2>
+      <p>
+        Os primeiros computadores eletrônicos eram programados com as mãos, literalmente. Não havia software no
+        sentido atual: o programa era a própria configuração elétrica da máquina.
+      </p>
+      <p>
+        Na Alemanha, Konrad Zuse construiu o Z3 (1941), eletromecânico, lido a partir de fita perfurada. No
+        Reino Unido, o Colossus (1943–44) ajudou a quebrar cifras nazistas e era configurado por painéis de
+        plugues e chaves. Nos EUA, o Harvard Mark I (1944) lia instruções de fita de papel.
+      </p>
+      <p>
+        O caso emblemático é o <b>ENIAC</b> (1945), na Universidade da Pensilvânia: cerca de 18 mil válvulas,
+        30 toneladas e nenhuma memória para guardar programas. Para mudar de tarefa, era preciso reconectar
+        cabos entre unidades e ajustar centenas de chaves rotativas, um trabalho que levava dias. As válvulas
+        queimavam com frequência, e boa parte da operação era caçar e trocar componentes.
+      </p>
+      <p>
+        Quem fazia esse trabalho eram seis matemáticas: Kay McNulty, Betty Jennings, Betty Snyder, Marlyn
+        Wescoff, Fran Bilas e Ruth Lichterman. Sem manual, estudaram os diagramas elétricos e inventaram na
+        prática técnicas como sub-rotinas e depuração. Por décadas foram tratadas como “operadoras”, e só
+        recentemente receberam o reconhecimento como pioneiras da programação.
+      </p>
+      <p>
+        A lição desse período é que o hardware era rápido, mas reconfigurá-lo era lento. O gargalo já não estava
+        no cálculo, e sim na instrução.
+      </p>
+
+      <h2>O programa armazenado (1945–1955)</h2>
+      <p>
+        A virada conceitual mais importante da história da computação foi guardar o programa na mesma memória
+        que os dados. Descrita no relatório de John von Neumann sobre o EDVAC (1945), com contribuições de
+        Eckert e Mauchly, a ideia ficou conhecida como <b>arquitetura de von Neumann</b>.
+      </p>
+      <p>
+        Com ela, trocar de programa passou a ser carregar números na memória, não reconectar cabos. O Manchester
+        Baby rodou o primeiro programa armazenado em junho de 1948, e o EDSAC, em Cambridge, entrou em serviço
+        regular em 1949.
+      </p>
+      <p>
+        Mas escrever programas ainda era escrever <b>código de máquina</b>: sequências de números binários ou
+        octais, cada um uma operação ou endereço. O passo seguinte foi o <b>Assembly</b>, que trocou números por
+        mnemônicos como <code>ADD</code> e <code>LOAD</code>, e o montador (<i>assembler</i>), programa que
+        traduz esses símbolos para binário. No EDSAC, a equipe de Maurice Wilkes criou “ordens iniciais” que já
+        faziam essa tradução, além de uma biblioteca de sub-rotinas reutilizáveis.
+      </p>
+      <p>
+        Nos EUA, <b>Grace Hopper</b> foi além. Em 1952 criou o A-0, um dos primeiros compiladores, e defendeu
+        uma ideia então vista como absurda: programar em algo próximo do inglês. Seu trabalho com o FLOW-MATIC
+        levaria diretamente ao COBOL.
+      </p>
+      <p>
+        O período também deu ao ofício um vocabulário duradouro. A palavra <i>bug</i> já existia na engenharia,
+        mas ficou famosa com a mariposa encontrada num relé do Harvard Mark II em 1947 e colada no diário de
+        bordo.
+      </p>
+
+      <h2>Programar em notação humana (1957–1965)</h2>
+      <p>
+        O ceticismo da época era técnico: um compilador geraria código lento demais para máquinas caríssimas. O
+        <b>FORTRAN</b> (IBM, 1957), liderado por John Backus, derrubou essa objeção ao produzir código quase tão
+        eficiente quanto o Assembly escrito à mão. Cientistas e engenheiros passaram a escrever fórmulas, e a
+        produtividade saltou.
+      </p>
+      <p>Em poucos anos surgiram as matrizes de quase tudo que veio depois:</p>
+      <ul>
+        <li><b>LISP</b> (1958), de John McCarthy: listas, recursão, coleta de lixo e código como dado. Foi a língua da inteligência artificial simbólica por décadas.</li>
+        <li><b>COBOL</b> (1959), de um comitê com forte influência de Grace Hopper: voltado a negócios, com sintaxe próxima do inglês. Ainda hoje roda boa parte dos sistemas bancários e governamentais.</li>
+        <li><b>ALGOL</b> (1958–1960): pouco usado comercialmente, mas trouxe blocos, escopo e a notação BNF para descrever gramáticas. Pascal, C e Java descendem dele.</li>
+        <li><b>BASIC</b> (1964), de Kemeny e Kurtz em Dartmouth: feito para estudantes de qualquer área, rodando em terminais de tempo compartilhado.</li>
+      </ul>
+      <p>
+        Nesse período o programador deixou de precisar conhecer cada registrador da máquina. Surgiram também os
+        sistemas operacionais em lote e, com o IBM System/360 (1964), a ideia de que um mesmo programa podia
+        rodar em uma família inteira de computadores.
+      </p>
+
+      <h2>Crise do software e programação estruturada (1965–1980)</h2>
+      <p>
+        O hardware ficou mais barato mais rápido do que os programas ficaram confiáveis. Projetos como o sistema
+        operacional OS/360 atrasaram anos e estouraram orçamentos. Fred Brooks, que o gerenciou, resumiu a lição
+        em <i>The Mythical Man-Month</i> (1975): colocar mais gente num projeto atrasado o atrasa ainda mais.
+      </p>
+      <p>
+        Em 1968, uma conferência da OTAN em Garmisch cunhou o termo <b>engenharia de software</b> e deu nome à
+        “crise do software”. No mesmo ano, Edsger Dijkstra publicou a carta <i>Go To Statement Considered
+        Harmful</i>, defendendo programas feitos de sequência, decisão e repetição, sem saltos arbitrários.
+        Nascia a <b>programação estruturada</b>: código que se lê de cima para baixo e pode ser raciocinado como
+        prova.
+      </p>
+      <p>
+        Nos Bell Labs, Ken Thompson e Dennis Ritchie criaram o <b>Unix</b> (1969) e a linguagem <b>C</b> (1972).
+        C era portável e próxima do hardware ao mesmo tempo, e o Unix, reescrito nela, pôde migrar entre
+        máquinas diferentes. A filosofia Unix, de programas pequenos que fazem uma coisa bem e se combinam por
+        <i>pipes</i>, ainda orienta o desenvolvimento atual.
+      </p>
+      <p>
+        Na mesma década vieram o <b>Pascal</b> (Niklaus Wirth, 1970), pensado para ensinar disciplina; o
+        <b>SQL</b> (IBM, anos 1970), sobre o modelo relacional de Edgar Codd, que tornou consultas a dados
+        declarativas; e linguagens como ML e Prolog, raízes dos paradigmas funcional e lógico. Margaret
+        Hamilton, que liderou o software de voo da Apollo, ajudou a popularizar a própria expressão “engenharia
+        de software” como disciplina séria.
+      </p>
+
+      <h2>Microcomputadores e orientação a objetos (1975–1990)</h2>
+      <p>
+        O microprocessador levou o computador da sala refrigerada para a mesa de casa. O Altair 8800 (1975)
+        inspirou Bill Gates e Paul Allen a escrever um interpretador BASIC para ele, e a Microsoft nasceu disso.
+        Apple II (1977), IBM PC (1981) e Commodore 64 (1982) puseram uma linguagem de programação no boot de
+        milhões de máquinas.
+      </p>
+      <p>
+        Uma geração inteira aprendeu a programar digitando listagens de revistas. No Brasil, clones como o TK-85
+        e os MSX nacionais, além das aulas de Logo nas escolas, cumpriram esse papel em meio à reserva de
+        mercado de informática.
+      </p>
+      <p>
+        Enquanto isso, no Xerox PARC, Alan Kay e sua equipe criaram o <b>Smalltalk</b> (anos 1970), em que tudo
+        é um objeto que troca mensagens com outros. A ideia vinha do Simula (Noruega, 1967) e propôs modelar
+        software como um conjunto de entidades com estado e comportamento. O PARC também inventou a interface
+        gráfica com janelas e mouse, que Apple e Microsoft popularizariam.
+      </p>
+      <p>
+        A <b>orientação a objetos</b> virou o paradigma dominante com o <b>C++</b> (Bjarne Stroustrup, 1985),
+        que acrescentou classes ao C sem abrir mão do desempenho. Paralelamente, ferramentas como Turbo Pascal
+        (1983) e, depois, Visual Basic (1991) inauguraram o ambiente integrado de desenvolvimento: editor,
+        compilador e depurador numa só janela.
+      </p>
+      <p>
+        Também nessa época Richard Stallman lançou o projeto GNU (1983) e a Free Software Foundation, semeando a
+        ideia de que código-fonte deveria ser livre para estudar, modificar e compartilhar.
+      </p>
+
+      <h2>Internet, web e código aberto (1990–2005)</h2>
+      <p>
+        A World Wide Web, proposta por Tim Berners-Lee no CERN (1989–91), transformou o software em algo
+        distribuído e conectado. Programar passou a incluir servidores, protocolos e páginas acessadas por
+        qualquer pessoa no mundo.
+      </p>
+      <p>As linguagens desse período ainda dominam o mercado:</p>
+      <ul>
+        <li><b>Python</b> (Guido van Rossum, 1991): legibilidade acima de tudo. Cresceu devagar e virou a língua franca da ciência de dados e da IA.</li>
+        <li><b>Java</b> (Sun, 1995): “escreva uma vez, rode em qualquer lugar”, graças à máquina virtual. Dominou sistemas corporativos e, depois, o Android.</li>
+        <li><b>JavaScript</b> (Brendan Eich, 1995): escrito em cerca de dez dias para o navegador Netscape. Tornou-se a única linguagem nativa da web e, com o Node.js (2009), também do servidor.</li>
+        <li><b>PHP</b> e <b>Ruby</b> (1995): popularizaram sites dinâmicos; o framework Ruby on Rails (2004) mudou a forma de construir aplicações web.</li>
+        <li><b>C#</b> (Microsoft, 2000): a resposta da Microsoft ao Java, base da plataforma .NET.</li>
+      </ul>
+      <p>
+        O <b>código aberto</b> deixou de ser movimento de nicho. Linus Torvalds publicou o kernel <b>Linux</b>
+        em 1991, e o Apache passou a servir a maior parte da web. O ensaio <i>A Catedral e o Bazar</i> (Eric
+        Raymond, 1997) argumentou que muitos olhos tornam os bugs rasos, e empresas começaram a contribuir com
+        projetos abertos.
+      </p>
+      <p>
+        Para coordenar milhares de colaboradores, Torvalds criou o <b>Git</b> (2005), sistema de controle de
+        versão distribuído. Somado ao GitHub (2008), ele virou a infraestrutura social da programação e, anos
+        depois, a principal fonte de dados para treinar modelos de IA que escrevem código.
+      </p>
+
+      <h2>Ágil, nuvem, mobile e dados (2001–2017)</h2>
+      <p>
+        O <b>Manifesto Ágil</b> (2001) reagiu aos processos pesados herdados da engenharia de software
+        tradicional. Em vez de especificar tudo antes, equipes passaram a entregar em ciclos curtos, com testes
+        automatizados e feedback constante. Scrum, Extreme Programming e o desenvolvimento orientado a testes
+        (TDD) viraram rotina.
+      </p>
+      <p>
+        A infraestrutura também virou software. A Amazon Web Services lançou o S3 e o EC2 em 2006, e servidores
+        passaram a ser criados por chamada de API em vez de comprados. O movimento <b>DevOps</b> juntou
+        desenvolvimento e operação, com integração e entrega contínuas (CI/CD); o Docker (2013) e o Kubernetes
+        (2014) padronizaram como empacotar e orquestrar aplicações.
+      </p>
+      <p>
+        O iPhone (2007) e o Android (2008) criaram uma nova plataforma e um novo mercado de apps. Linguagens como
+        Swift (2014) e Kotlin (2016) surgiram para ela, enquanto Go (2009) e Rust (2015) atacaram problemas de
+        concorrência e segurança de memória.
+      </p>
+      <p>
+        Ao mesmo tempo, os dados passaram ao centro. Hadoop (2006) e Spark (2014) distribuíram o processamento
+        de grandes volumes; Python, com NumPy, pandas e scikit-learn, e o R tornaram análise e modelagem
+        acessíveis a economistas, estatísticos e analistas. Os notebooks Jupyter misturaram código, texto e
+        gráfico, e programar virou também uma forma de investigar.
+      </p>
+      <p>
+        Uma consequência prática: o Stack Overflow (2008) e o GitHub tornaram a busca e a reutilização de código
+        alheio parte normal do trabalho. O programador médio já escrevia menos do zero e combinava mais peças
+        prontas.
+      </p>
+
+      <h2>Aprendizado de máquina e assistentes de código (2012–2023)</h2>
+      <p>
+        O aprendizado de máquina inverteu a lógica clássica da programação. Em vez de escrever as regras, o
+        programador fornece exemplos e o algoritmo estima as regras, algo familiar para quem vem da estatística
+        e da econometria. Andrej Karpathy chamou isso de “Software 2.0” em 2017: parte do programa passa a ser um
+        conjunto de pesos aprendidos.
+      </p>
+      <p>
+        A virada técnica veio em etapas. Em 2012, a rede AlexNet venceu com folga a competição ImageNet usando
+        GPUs, inaugurando a era do <i>deep learning</i>. Frameworks como TensorFlow (2015) e PyTorch (2016)
+        tornaram redes neurais programáveis em Python. Em 2017, o artigo <i>Attention Is All You Need</i>, do
+        Google, apresentou a arquitetura <b>Transformer</b>, base de todos os grandes modelos de linguagem
+        atuais.
+      </p>
+      <p>
+        Como havia bilhões de linhas de código público, código virou um dos domínios em que esses modelos mais
+        aprenderam. O <b>GitHub Copilot</b> (prévia em 2021, lançamento em 2022), baseado no Codex da OpenAI,
+        trouxe o autocompletar de funções inteiras para o editor. Em novembro de 2022, o <b>ChatGPT</b> levou a
+        conversa com modelos ao grande público, e pedir código em linguagem natural virou hábito.
+      </p>
+      <p>
+        Nessa fase, a IA era um <b>assistente</b>: sugeria, completava e explicava, mas o humano copiava, colava,
+        rodava e corrigia. O ciclo de execução ainda estava inteiramente nas mãos do programador.
+      </p>
+
+      <h2>Agentes de IA: do assistente ao executor (2024–2026)</h2>
+      <p>
+        A diferença entre um assistente e um <b>agente</b> é quem fecha o ciclo. Um agente recebe um objetivo,
+        lê o repositório, planeja, edita vários arquivos, roda testes no terminal, lê os erros e tenta de novo,
+        até entregar ou pedir ajuda. O modelo deixa de apenas sugerir texto e passa a usar ferramentas.
+      </p>
+      <p>
+        O movimento ganhou forma em 2024, com o Devin e com benchmarks como o SWE-bench, que mede a capacidade de
+        resolver <i>issues</i> reais de projetos abertos. Em novembro daquele ano, a Anthropic propôs o Model
+        Context Protocol (MCP), um padrão aberto para conectar modelos a ferramentas e dados externos. Em 2025,
+        agentes de linha de comando e de editor, como Claude Code, Codex da OpenAI, Cursor e o modo agente do
+        Copilot, saíram do experimento e entraram na rotina das equipes.
+      </p>
+      <p>
+        Em fevereiro de 2025, Andrej Karpathy cunhou o termo <b><i>vibe coding</i></b>: descrever o que se quer,
+        aceitar o que a IA gera e quase não ler o código. Funcionou bem para protótipos e popularizou a criação
+        de software por não programadores. Um ano depois, ele relatou ter passado de cerca de 80% de código
+        escrito à mão para 80% de código feito por agentes em poucas semanas, e em fevereiro de 2026 propôs um
+        nome mais sóbrio para a prática profissional: <b>engenharia agêntica</b>.
+      </p>
+      <p>
+        A distinção importa. No <i>vibe coding</i>, o humano ignora o código; na engenharia agêntica, o humano
+        especifica, divide o trabalho, define testes e critérios de aceite, revisa e responde pelo resultado. Em
+        2026, o padrão que se consolida inclui:
+      </p>
+      <ul>
+        <li><b>Sessões longas e autônomas</b>: agentes trabalham dezenas de minutos ou horas numa tarefa, em segundo plano.</li>
+        <li><b>Vários agentes em paralelo</b>: um planeja, outros implementam, testam e revisam, à semelhança de uma equipe.</li>
+        <li><b>Verificação como gargalo</b>: gerar código ficou barato; testar, revisar e garantir segurança ficou caro.</li>
+        <li><b>Contexto como insumo</b>: arquivos de instruções do projeto, documentação e conectores (via MCP) determinam a qualidade do que o agente entrega.</li>
+      </ul>
+      <p>
+        Os riscos também são novos: código plausível mas frágil, dívida técnica gerada em volume,
+        vulnerabilidades sutis e a perda de prática de quem nunca escreveu a solução à mão. Como nas outras
+        viradas, a camada nova não dispensa quem entende as de baixo.
+      </p>
+
+      <h2>O que muda e o que permanece</h2>
+      <p>
+        Olhando a sequência inteira, cada era respondeu ao gargalo da anterior. Reconectar cabos era lento, então
+        o programa foi para a memória; escrever binário era penoso, então vieram Assembly e compiladores;
+        sistemas grandes ficaram caóticos, então vieram estrutura, objetos e processos; escrever tudo à mão
+        ficou caro, então vieram bibliotecas, assistentes e agentes.
+      </p>
+      <p>
+        O trabalho mudou de lugar, não desapareceu. As programadoras do ENIAC pensavam em fios; um engenheiro de
+        2026 pensa em especificações, testes e revisão. Em comum, ambos precisam decompor um problema, prever
+        onde ele quebra e verificar se a máquina fez o que se pretendia.
+      </p>
+      <p>
+        Há também uma questão filosófica que atravessa a história. Lovelace escreveu que a Máquina Analítica não
+        tinha pretensão de originar nada, apenas de fazer o que soubéssemos ordená-la a fazer. Turing respondeu a
+        essa objeção em 1950, e os agentes de hoje reabrem a discussão: quando o “como” é delegado, programar se
+        aproxima de formular bem o “o quê” e de julgar se o resultado está certo.
+      </p>
+
+      <blockquote>
+        A programação sempre foi menos sobre digitar e mais sobre pensar com precisão.
+      </blockquote>
+
+      <p class="fim">
+        As ferramentas encurtaram a distância até a máquina, mas a precisão continua sendo responsabilidade
+        humana.
+      </p>
+
+      <div class="tags" style="margin-top:28px">
+        <a href="../#artigos">Computação</a>
+        <a href="../#artigos">História</a>
+        <a href="../#artigos">Sociedade</a>
+      </div>
+    </div>
+
+    <footer class="autor">
+      <img src="../cesar.jpg" alt="Foto de Cesar Augusto Andrade Ferreira">
+      <div>
+        <b>Cesar Augusto Andrade Ferreira</b> é economista pela UEA, analista de dados e amante do cinema e da filosofia.
+        Escreve sobre economia, educação, sociedade e cinema em <a href="../">Notas de Cesar</a>.
+      </div>
+    </footer>
+
+    <a class="voltar" href="../#artigos">← Todos os artigos</a>
+  </article>
+
+</body>
+</html>

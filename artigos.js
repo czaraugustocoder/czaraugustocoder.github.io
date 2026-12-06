@@ -9,6 +9,15 @@
 
 const ARTIGOS = [
   {
+    id: "do-fio-ao-agente",
+    editoria: "Computação · História · Sociedade",
+    titulo: "Do fio ao agente",
+    linha: "Dos cartões perfurados aos agentes de IA: uma breve história de como aprendemos a dar ordens às máquinas",
+    data: "Dezembro/2026",
+    capa: "artigos/img/do-fio-ao-agente-capa.jpg",
+    alt: "Ilustração em mosaico de um fio dourado que atravessa a história da programação, do tear de Jacquard aos agentes de IA"
+  },
+  {
     id: "poderoso-chefao-maquiavel",
     editoria: "Cultura · Cinema · Filosofia",
     titulo: "O Poderoso Chefão sob uma perspectiva maquiavélica",
