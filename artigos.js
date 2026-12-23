@@ -9,6 +9,16 @@
 
 const ARTIGOS = [
   {
+    id: "gran-torino",
+    editoria: "Cultura · Cinema",
+    titulo: "Gran Torino",
+    linha: "O homem que moldou a imagem do machão de poucas palavras do cinema também soube desmontá-lo",
+    data: "Dezembro/2026",
+    capa: "artigos/img/gran-torino-capa.jpg",
+    alt: "Clint Eastwood como Walt Kowalski, de camiseta escura, apontando um rifle à noite em Gran Torino",
+    foco: "80% 30%"
+  },
+  {
     id: "do-fio-ao-agente",
     editoria: "Computação · História · Sociedade",
     titulo: "Do fio ao agente",
