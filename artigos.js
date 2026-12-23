@@ -11,7 +11,7 @@ const ARTIGOS = [
   {
     id: "gran-torino",
     editoria: "Cultura · Cinema",
-    titulo: "Gran Torino",
+    titulo: "Gran Torino, síntese da carreira cinematográfica de Clint Eastwood",
     linha: "O homem que moldou a imagem do machão de poucas palavras do cinema também soube desmontá-lo",
     data: "Dezembro/2026",
     capa: "artigos/img/gran-torino-capa.jpg",
